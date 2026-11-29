@@ -10,7 +10,7 @@ services:
       - GEN3_ENABLED=True
       - GEN4_ENABLED=True
       - MDNS_ENABLED=True
-      - TZ=America/New_York
+      # - TZ=America/New_York
       # - TZ=Etc/UTC # uncomment and change only if Vacuula cannot detect your timezone automatically
       # - HOST_IP= # uncomment and change only if Vacuula cannot detect your host IP automatically
       # - LOG_LEVEL=info # debug, info, warning, error
